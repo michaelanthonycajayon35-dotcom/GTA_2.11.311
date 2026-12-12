@@ -2132,7 +2132,7 @@ void HideEntity(CEntityGTA *pEntity)
 
 /* =========== RemoveBuildings ============= */
 int iBuildingToRemoveCount;
-REMOVEBUILDING_DATA BuildingToRemove[1000];
+// REMOVEBUILDING_DATA BuildingToRemove[1000];
 
 std::list<REMOVE_BUILDING_DATA> RemoveBuildingData;
 
