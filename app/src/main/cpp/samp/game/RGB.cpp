@@ -2,4 +2,4 @@
 // Created by x1y2z on 11.04.2023.
 //
 
-#include "rgb.h"
+#include "RGB.h"
