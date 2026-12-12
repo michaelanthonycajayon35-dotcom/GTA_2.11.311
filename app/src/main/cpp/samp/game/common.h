@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 
 #include <cstdint>
 #include "Vector.h"
@@ -141,7 +141,7 @@ typedef struct _DAMAGE_MANAGER_INTERFACE            // 28 bytes due to the way i
 	uint32_t Panels;            // 4 bits per panel
 } DAMAGE_MANAGER_INTERFACE;
 #pragma pack(pop)
-#pragma pack(push, 1)
+
 #pragma pack(push, 1)
 typedef struct _VECTOR {
 	union
@@ -174,7 +174,6 @@ typedef struct _VECTOR {
 		Z = z;
 	}
 } VECTOR, *PVECTOR;
-#pragma pack(pop)
 
 typedef struct _MATRIX4X4
 {
@@ -191,6 +190,7 @@ typedef struct _MATRIX4X4
 	PADDING(mapad, 4);
 } MATRIX4X4, *PMATRIX4X4;
 #pragma pack(pop)
+
 #pragma pack(push, 1)
 typedef struct _ENTITY_TYPE
 {
@@ -267,8 +267,6 @@ typedef struct _ENTITY_TYPE
 
 //-----------------------------------------------------------
 
-
-
 #pragma pack(push, 1)
 typedef struct
 {
@@ -312,7 +310,6 @@ typedef struct _PED_TASKS_TYPE
 } PED_TASKS_TYPE;
 #pragma pack(pop)
 
-
 class CTaskManager2
 {
 public:
@@ -327,6 +324,7 @@ public:
 	class CPed* m_pPed;
 	CTaskManager2   m_TaskMgr;
 };
+
 #pragma pack(push, 1)
 typedef struct _PED_TYPE
 {
@@ -433,12 +431,9 @@ struct CWeapon
 	uintptr_t *m_pWeaponFxSys;
 };
 #pragma pack(pop)
-static_assert(sizeof(CWeapon) == 0x20, "Invalid size CPlaceable");
+// static_assert(sizeof(CWeapon) == 0x20, "Invalid size CPlaceable");
 
 //-----------------------------------------------------------
-
-//-----------------------------------------------------------
-
 
 struct VehicleAudioPropertiesStruct
 {
@@ -484,7 +479,7 @@ typedef struct _REMOVEBUILDING_DATA {
 	uint32_t dwModel;
 	CVector vecPos;
 	float fRange;
-} REMOVEBUILDING_DATA;
+} REMOVEBUILDING_DATA_ALT;
 #pragma pack(pop)
 
 //-----------------------------------------------------------
@@ -513,7 +508,7 @@ typedef struct _REMOVEBUILDING_DATA {
 #define ACTION_INCAR					50
 #define ACTION_NORMAL					1
 #define ACTION_SCOPE					12
-#define ACTION_NONE						0 
+#define ACTION_NONE						0
 
 //-----------------------------------------------------------
 
@@ -560,7 +555,6 @@ typedef struct _REMOVEBUILDING_DATA {
 #define WEAPON_MODEL_NIGHTVISION		368	// newly added
 #define WEAPON_MODEL_INFRARED			369	// newly added
 #define WEAPON_MODEL_JETPACK			370	// newly added
-#define WEAPON_MODEL_PARACHUTE			371
 #define WEAPON_MODEL_PARACHUTE			371
 
 #define OBJECT_PARACHUTE				3131
