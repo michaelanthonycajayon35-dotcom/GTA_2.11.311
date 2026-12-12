@@ -46,6 +46,7 @@ android {
     packagingOptions {
         jniLibs {
             excludes += ['META-INF/*']
+            pickFirsts += ['**/libbass.so']
         }
         resources {
             excludes += ['META-INF/*']
