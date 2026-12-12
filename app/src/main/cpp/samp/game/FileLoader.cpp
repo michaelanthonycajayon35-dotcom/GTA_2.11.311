@@ -99,8 +99,9 @@ int32 CFileLoader::LoadObject(const char* line) {
     return modelId;
 }
 
-extern int iBuildingToRemoveCount;
-extern REMOVEBUILDING_DATA BuildingToRemove[1000];
+// Naka-disable muna: walang definition ang REMOVEBUILDING_DATA
+// extern int iBuildingToRemoveCount;
+// extern REMOVEBUILDING_DATA BuildingToRemove[1000];
 
 CEntityGTA* CFileLoader::LoadObjectInstance1(const char* line) {
     char modelName[24];
