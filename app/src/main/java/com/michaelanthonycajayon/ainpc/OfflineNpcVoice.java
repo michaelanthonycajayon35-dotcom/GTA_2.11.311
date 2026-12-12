@@ -11,7 +11,7 @@ import java.util.Locale;
 
 public class OfflineNpcVoice {
 
-    private final TextToSpeech tts;
+    private TextToSpeech tts;
     private boolean isReady = false;
 
     public OfflineNpcVoice(Context context) {
