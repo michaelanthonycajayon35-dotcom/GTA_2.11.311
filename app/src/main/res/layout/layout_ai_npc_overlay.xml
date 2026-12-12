@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Author: MichaelAnthonyCajayon -->
+<LinearLayout android:background="#CC121212" android:id="@+id/ai_npc_overlay_root" android:layout_height="wrap_content" android:layout_width="wrap_content" android:orientation="vertical" android:padding="10dp" xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView android:id="@+id/tv_npc_header" android:layout_height="wrap_content" android:layout_width="wrap_content" android:text="MichaelAnthonyCajayon • AI NPC" android:textColor="#FFD54F" android:textSize="12sp" android:textStyle="bold"/>
+
+    <TextView android:id="@+id/tv_npc_dialogue" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_width="260dp" android:text="Pindutin ang Mic at kausapin ang NPC..." android:textColor="#FFFFFF" android:textSize="13sp"/>
+
+    <TextView android:id="@+id/tv_npc_action" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:layout_width="wrap_content" android:text="Action: IDLE | Mood: NEUTRAL" android:textColor="#80CBC4" android:textSize="11sp"/>
+
+    <LinearLayout android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:orientation="horizontal">
+
+        <Button android:id="@+id/btn_npc_mic" android:layout_height="38dp" android:layout_width="wrap_content" android:text="MIC (OFFLINE)" android:textSize="12sp"/>
+
+        <Button android:id="@+id/btn_npc_cycle" android:layout_height="38dp" android:layout_marginStart="8dp" android:layout_width="wrap_content" android:text="NPC: Kanto OG" android:textSize="12sp"/>
+    </LinearLayout>
+</LinearLayout>
