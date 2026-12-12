@@ -1,32 +1,26 @@
+/**
+ * Modified for Offline Launch by MichaelAnthonyCajayon
+ */
 package com.rockstargames.gtasa;
 
-import com.kurdish.roleplay.R;
-import com.rockstargames.oswrapper.DownloaderActivityBase;
-import com.rockstargames.oswrapper.DownloaderConfig;
-import com.rockstargames.oswrapper.DownloaderPackConfig;
-import com.rockstargames.oswrapper.DownloaderPackType;
-import kotlin.Metadata;
-import kotlin.collections.CollectionsKt;
+import android.content.Intent;
+import android.os.Bundle;
+import androidx.appcompat.app.AppCompatActivity;
 
-/* JADX INFO: compiled from: DownloaderActivity.kt */
-/* JADX INFO: loaded from: classes.dex */
-public final class DownloaderActivity extends DownloaderActivityBase {
-    private final DownloaderConfig config = new DownloaderConfig(
-            R.drawable.download_background,
-            GameActivity.class,
-            CollectionsKt.listOf(new DownloaderPackConfig[] {
-                    new DownloaderPackConfig("data_main", R.string.asset_pack_main, DownloaderPackType.INSTALL),
-                    new DownloaderPackConfig("data_sfx1", R.string.asset_pack_sfx1, DownloaderPackType.INSTALL),
-                    new DownloaderPackConfig("data_sfx2", R.string.asset_pack_sfx2, DownloaderPackType.INSTALL),
-                    new DownloaderPackConfig("data_streams", R.string.asset_pack_streams, DownloaderPackType.INSTALL)
-            })
-    );
+public final class DownloaderActivity extends AppCompatActivity {
 
-    public DownloaderActivity() throws Exception {
-    }
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
 
-    @Override // com.rockstargames.oswrapper.DownloaderActivityBase
-    protected DownloaderConfig getConfig() {
-        return this.config;
+        Intent intent = new Intent(this, GameActivity.class);
+        intent.putExtra("packNames", new String[]{
+                "data_main", "data_sfx1", "data_sfx2", "data_streams"
+        });
+        intent.putExtra("packPaths", new String[]{
+                null, null, null, null
+        });
+        startActivity(intent);
+        finish();
     }
 }
