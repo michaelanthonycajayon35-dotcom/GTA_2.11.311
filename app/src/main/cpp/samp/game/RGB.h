@@ -8,14 +8,7 @@
 #include <cstdint>
 #include <cmath>
 #include <random>
-
-struct RwRGBA {
-    uint8_t red{}, green{}, blue{}, alpha{};
-};
-
-struct RwRGBAReal {
-    float red{}, green{}, blue{}, alpha{};
-};
+#include "RW/color.h"
 
 class CRGB {
 public:
